@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Si Hubieras Estado Allí — Catástrofes históricas recreadas en segunda persona</title>
+<meta name="description" content="Documentales inmersivos en español sobre las grandes catástrofes de la historia: Pompeya, el Titanic, Prípiat y la Sociedad de la Nieve, recreadas en segunda persona con rigor histórico. Cada sábado, un episodio nuevo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Si Hubieras Estado Allí">
+<meta property="og:description" content="Catástrofes históricas recreadas en segunda persona. ¿Qué habrías hecho tú?">
+<meta property="og:image" content="https://i.ytimg.com/vi/GLl9OYpGZ_s/hqdefault.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌋</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="immersive">
+
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="index.html">Si Hubieras <em>Estado Allí</em></a>
+    <nav aria-label="Principal">
+      <a href="#explorar">Explorar</a>
+      <a href="#linea-tiempo">Línea del tiempo</a>
+      <a href="#archivo">El Archivo</a>
+      <a href="#podcast">Pódcast</a>
+      <a href="#canal">Sobre el proyecto</a>
+    </nav>
+    <a class="btn small" href="https://www.youtube.com/@SiHubierasEstadoAlli" target="_blank" rel="noopener">Suscribirse</a>
+  </div>
+</header>
+
+<nav class="scene-dots" aria-label="Ir a cada episodio">
+  <a href="#inicio" data-dot="inicio" aria-label="Inicio"></a>
+  <a href="#pompeya" data-dot="pompeya" aria-label="Pompeya, 79 d. C."></a>
+  <a href="#titanic" data-dot="titanic" aria-label="Titanic, 1912"></a>
+  <a href="#pripiat" data-dot="pripiat" aria-label="Prípiat, 1986"></a>
+  <a href="#andes" data-dot="andes" aria-label="Andes, 1972"></a>
+  <a href="#canal" data-dot="canal" aria-label="El canal"></a>
+</nav>
+
+<main>
+<!-- INTRO -->
+<section class="scene scene-intro" id="inicio" data-scene>
+  <div class="scene-media" data-parallax>
+    <img src="https://i.ytimg.com/vi/GLl9OYpGZ_s/maxresdefault.jpg" alt="Erupción del Vesubio sobre Pompeya"
+         onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/GLl9OYpGZ_s/hqdefault.jpg'">
+  </div>
+  <canvas class="particles" data-particles="embers" aria-hidden="true"></canvas>
+  <div class="fog"></div><div class="fog f2"></div>
+  <div class="scene-in">
+    <p class="kicker reveal">Documentales inmersivos · En español</p>
+    <h1 class="mega reveal">No leas la historia.<span>Vívela desde dentro.</span></h1>
+    <p class="lead reveal">Pompeya bajo la ceniza. El Titanic en su última noche. Prípiat sin saber que el reactor
+      había explotado. Cada sábado recreamos una catástrofe histórica en segunda persona, con rigor y fuentes,
+      para que la vivas como si hubieras estado allí.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="https://www.youtube.com/watch?v=GLl9OYpGZ_s" target="_blank" rel="noopener">▶ Ver el episodio más popular: Pompeya</a>
+      <a class="btn ghost" href="#explorar">Explorar catástrofes ↓</a>
+    </div>
+    <div class="hero-meta reveal">
+      <div><b>Cada sábado</b>un episodio nuevo, 20:00</div>
+      <div><b>Dom–Jue</b>un Short diario, 19:00</div>
+      <div><b>Viernes</b>pódcast «Los 5 Archivos Secretos»</div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Desliza</div>
+</section>
+
+<!-- BUSCADOR / CATEGORÍAS -->
+<div class="archive-bar" id="explorar">
+  <div class="wrap">
+    <div class="archive-head">
+      <div>
+        <p class="kicker">Explorar catástrofes</p>
+        <h2>Elige tu escenario</h2>
+      </div>
+      <p class="archive-note">Busca por suceso, lugar o año, o entra por el entorno: el mar, el aire, el fuego.
+        Cada episodio ocupa la pantalla entera: entra, lee la ficha y mira el vídeo.</p>
+    </div>
+    <div class="tools">
+      <div class="search">
+        <input id="buscador" type="search" placeholder="Buscar: Pompeya, Titanic, 1986, Andes…" aria-label="Buscar episodios">
+      </div>
+      <div class="chips" role="group" aria-label="Filtrar por categoría">
+        <button class="chip active" data-cat="todos">Todos</button>
+        <button class="chip" data-cat="mar">🌊 En el mar</button>
+        <button class="chip" data-cat="tierra">⛏️ Bajo tierra</button>
+        <button class="chip" data-cat="aire">✈️ En el aire</button>
+        <button class="chip" data-cat="fuego">🔥 Fuego y ciudades</button>
+        <button class="chip" data-cat="naturaleza">🌋 Naturaleza extrema</button>
+      </div>
+    </div>
+    <p class="no-results" id="sin-resultados">Aún no hay episodios en este escenario: el archivo crece cada sábado. Prueba con «Pompeya», «1912» o «Andes».</p>
+  </div>
+</div>
+
+<!-- POMPEYA -->
+<section class="scene ep-scene theme-fire" id="pompeya" data-scene data-cat="fuego naturaleza"
+         data-search="pompeya vesubio 79 erupcion volcan ceniza herculano roma italia sepultada viva">
+  <div class="scene-media" data-parallax>
+    <img src="https://i.ytimg.com/vi/GLl9OYpGZ_s/maxresdefault.jpg" alt="Miniatura: Pompeya, 79 d. C., el Vesubio en erupción" loading="lazy"
+         onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/GLl9OYpGZ_s/hqdefault.jpg'">
+  </div>
+  <canvas class="particles" data-particles="embers" aria-hidden="true"></canvas>
+  <div class="fog"></div>
+  <div class="giant-year" data-drift aria-hidden="true">79</div>
+  <div class="scene-in">
+    <p class="scene-index reveal">Episodio 01 / 04 · Fuego y ciudades</p>
+    <p class="scene-hook reveal">Sepultada viva</p>
+    <h2 class="scene-title reveal">Pompeya, 79 d. C.: el día que el cielo se volvió negro</h2>
+    <p class="lead reveal">Una ciudad entera bajo la ceniza del Vesubio. Qué pasó hora a hora
+      y por qué casi nadie entendió lo que venía hasta que fue tarde.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="episodios/pompeya.html">Entrar en Pompeya →</a>
+      <a class="btn ghost" href="https://www.youtube.com/watch?v=GLl9OYpGZ_s" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+<!-- TITANIC -->
+<section class="scene ep-scene theme-ice" id="titanic" data-scene data-cat="mar"
+         data-search="titanic 1912 barco iceberg naufragio atlantico white star dos horas">
+  <div class="scene-media" data-parallax>
+    <img src="https://i.ytimg.com/vi/9-ovn0Mxgjg/maxresdefault.jpg" alt="Miniatura: Titanic, 1912, junto al iceberg" loading="lazy"
+         onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/9-ovn0Mxgjg/hqdefault.jpg'">
+  </div>
+  <canvas class="particles" data-particles="snow" aria-hidden="true"></canvas>
+  <div class="fog"></div><div class="fog f2"></div>
+  <div class="giant-year" data-drift aria-hidden="true">1912</div>
+  <div class="scene-in">
+    <p class="scene-index reveal">Episodio 02 / 04 · En el mar</p>
+    <p class="scene-hook reveal">2 horas</p>
+    <h2 class="scene-title reveal">Titanic, 1912: el barco más grande del mundo</h2>
+    <p class="lead reveal">Dos horas y cuarenta minutos entre el impacto y el fondo del Atlántico.
+      La noche en que el barco «insumergible» se partió en dos.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="episodios/titanic.html">Subir a bordo →</a>
+      <a class="btn ghost" href="https://www.youtube.com/watch?v=9-ovn0Mxgjg" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRÍPIAT -->
+<section class="scene ep-scene theme-toxic" id="pripiat" data-scene data-cat="fuego"
+         data-search="pripiat chernobil 1986 reactor nuclear ucrania evacuacion radiacion nadie les aviso">
+  <div class="scene-media" data-parallax>
+    <img src="https://i.ytimg.com/vi/6rA90WZWy0o/maxresdefault.jpg" alt="Miniatura: Prípiat, 1986, la ciudad evacuada tras Chernóbil" loading="lazy"
+         onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/6rA90WZWy0o/hqdefault.jpg'">
+  </div>
+  <canvas class="particles" data-particles="dust" aria-hidden="true"></canvas>
+  <div class="fog"></div>
+  <div class="giant-year" data-drift aria-hidden="true">1986</div>
+  <div class="scene-in">
+    <p class="scene-index reveal">Episodio 03 / 04 · Fuego y ciudades</p>
+    <p class="scene-hook reveal">Nadie les avisó</p>
+    <h2 class="scene-title reveal">Prípiat vivió 36 horas sin saber que Chernóbil había explotado</h2>
+    <p class="lead reveal">El reactor explotó de madrugada y la ciudad siguió su vida normal
+      durante día y medio, bajo una nube invisible.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="episodios/pripiat.html">Entrar en Prípiat →</a>
+      <a class="btn ghost" href="https://www.youtube.com/watch?v=6rA90WZWy0o" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+<!-- ANDES -->
+<section class="scene ep-scene theme-snow" id="andes" data-scene data-cat="aire naturaleza"
+         data-search="andes 1972 sociedad de la nieve vuelo 571 uruguay rugby supervivencia parrado canessa nadie viene">
+  <div class="scene-media" data-parallax>
+    <img src="https://i.ytimg.com/vi/BbGNtscYPFw/maxresdefault.jpg" alt="Miniatura: Andes, 1972, el fuselaje en la nieve" loading="lazy"
+         onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/BbGNtscYPFw/hqdefault.jpg'">
+  </div>
+  <canvas class="particles" data-particles="blizzard" aria-hidden="true"></canvas>
+  <div class="fog"></div><div class="fog f2"></div>
+  <div class="giant-year" data-drift aria-hidden="true">1972</div>
+  <div class="scene-in">
+    <p class="scene-index reveal">Episodio 04 / 04 · En el aire</p>
+    <p class="scene-hook reveal">Nadie viene</p>
+    <h2 class="scene-title reveal">Les dieron por muertos el día 10. Sobrevivieron 72 días en los Andes</h2>
+    <p class="lead reveal">Escucharon por la radio que la búsqueda se había cancelado. Aun así,
+      dos de ellos cruzaron la cordillera a pie para salvar a los demás.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="episodios/andes.html">Subir a la cordillera →</a>
+      <a class="btn ghost" href="https://www.youtube.com/watch?v=BbGNtscYPFw" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- EXPLORAR POR ENTORNOS -->
+<section id="entornos" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Archivo por escenarios</p>
+      <h2>¿Dónde quieres estar cuando todo se rompa?</h2>
+      <p>Sin categorías académicas: entra por lo que se siente. El frío del Atlántico,
+         la ceniza cayendo, el silencio de una ciudad evacuada.</p>
+    </div>
+    <div class="cats env-cats">
+      <button class="cat-card reveal" data-goto-cat="mar">
+        <div class="ico" aria-hidden="true">🌊</div><h3>En el mar</h3>
+        <p>Agua a −2 °C y botes que no llegan para todos.</p></button>
+      <button class="cat-card reveal d1" data-goto-cat="tierra">
+        <div class="ico" aria-hidden="true">⛏️</div><h3>Bajo tierra</h3>
+        <p>Minas, túneles y ciudades sepultadas. Muy pronto en el archivo.</p></button>
+      <button class="cat-card reveal d2" data-goto-cat="aire">
+        <div class="ico" aria-hidden="true">✈️</div><h3>En el aire</h3>
+        <p>Un minuto de caída y 72 días para contarlo.</p></button>
+      <button class="cat-card reveal d3" data-goto-cat="fuego">
+        <div class="ico" aria-hidden="true">🔥</div><h3>Fuego y ciudades</h3>
+        <p>Ceniza sobre Pompeya, grafito ardiendo sobre Prípiat.</p></button>
+      <button class="cat-card reveal" data-goto-cat="naturaleza">
+        <div class="ico" aria-hidden="true">🌋</div><h3>Naturaleza extrema</h3>
+        <p>Volcanes y cordilleras que no negocian con nadie.</p></button>
+    </div>
+  </div>
+</section>
+
+<!-- LÍNEA DEL TIEMPO -->
+<section id="linea-tiempo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Línea del tiempo</p>
+      <h2>Viaja a una época concreta</h2>
+      <p>Del siglo I a la era nuclear: cada punto es una noche que puedes vivir desde dentro.</p>
+    </div>
+    <div class="time-track reveal" role="list">
+      <a class="time-point" role="listitem" href="episodios/pompeya.html">
+        <span class="time-year">79 d. C.</span><span class="time-dot"></span>
+        <b>Pompeya</b><span>Siglo I · Imperio romano</span></a>
+      <a class="time-point" role="listitem" href="episodios/titanic.html">
+        <span class="time-year">1912</span><span class="time-dot"></span>
+        <b>Titanic</b><span>Siglo XX · La era del vapor</span></a>
+      <a class="time-point" role="listitem" href="episodios/andes.html">
+        <span class="time-year">1972</span><span class="time-dot"></span>
+        <b>Andes</b><span>Siglo XX · Sociedad de la Nieve</span></a>
+      <a class="time-point" role="listitem" href="episodios/pripiat.html">
+        <span class="time-year">1986</span><span class="time-dot"></span>
+        <b>Prípiat</b><span>Siglo XX · Era nuclear</span></a>
+      <div class="time-point soon" role="listitem">
+        <span class="time-year">1914</span><span class="time-dot"></span>
+        <b>Tregua de Navidad</b><span>Próximo episodio · Sábado 20:00</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- EL ARCHIVO -->
+<section id="archivo" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">El Archivo</p>
+      <h2>Fuentes, curiosidades y escala</h2>
+      <p>La recreación es inmersiva; los datos, verificados. Esto es lo que hay detrás de cada guion.</p>
+    </div>
+    <div class="archive-grid">
+      <article class="archive-card reveal">
+        <h3>📜 Fuentes reales</h3>
+        <ul>
+          <li><b>Pompeya:</b> las cartas de Plinio el Joven, primer relato de una erupción.</li>
+          <li><b>Titanic:</b> investigaciones oficiales británica y estadounidense de 1912.</li>
+          <li><b>Prípiat:</b> informes de la OIEA y testimonios de evacuados y bomberos.</li>
+          <li><b>Andes:</b> testimonios de los 16 supervivientes de la Sociedad de la Nieve.</li>
+        </ul>
+      </article>
+      <article class="archive-card reveal d1">
+        <h3>🔍 Curiosidades técnicas</h3>
+        <ul>
+          <li>El mar del Titanic estaba a unos −2 °C: sobrevivir en el agua era cuestión de minutos.</li>
+          <li>En Prípiat dijeron «tres días» al evacuar; la ciudad sigue vacía desde 1986.</li>
+          <li>El fuselaje de los Andes quedó a unos 3.570 m, invisible desde el aire.</li>
+          <li>La ceniza que mató Pompeya también la conservó como cápsula del tiempo.</li>
+        </ul>
+      </article>
+      <article class="archive-card reveal d2">
+        <h3>⏱️ Comparativa de escala</h3>
+        <ul>
+          <li><b>2 h 40 min</b> tardó el Titanic en desaparecer.</li>
+          <li><b>36 horas</b> vivió Prípiat sin saber que el reactor había explotado.</li>
+          <li><b>72 días</b> sobrevivieron en los Andes tras ser dados por muertos.</li>
+          <li><b>Siglos</b> estuvo Pompeya sellada bajo la ceniza.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="sec-head reveal" style="margin-top:70px">
+      <p class="kicker">Galería visual</p>
+      <h2>Láminas del archivo</h2>
+      <p>Imágenes clave de cada episodio en grande, para descargar como fondo de pantalla. Sin correo, sin registro: clic y tuya.</p>
+    </div>
+    <div class="gallery">
+      <a class="gal reveal" href="https://i.ytimg.com/vi/GLl9OYpGZ_s/maxresdefault.jpg" target="_blank" rel="noopener" download>
+        <img src="https://i.ytimg.com/vi/GLl9OYpGZ_s/hqdefault.jpg" alt="Pompeya bajo la erupción del Vesubio" loading="lazy">
+        <span>Pompeya, 79 d. C. · Descargar en grande ↓</span></a>
+      <a class="gal reveal d1" href="https://i.ytimg.com/vi/9-ovn0Mxgjg/maxresdefault.jpg" target="_blank" rel="noopener" download>
+        <img src="https://i.ytimg.com/vi/9-ovn0Mxgjg/hqdefault.jpg" alt="El Titanic junto al iceberg" loading="lazy">
+        <span>Titanic, 1912 · Descargar en grande ↓</span></a>
+      <a class="gal reveal d2" href="https://i.ytimg.com/vi/6rA90WZWy0o/maxresdefault.jpg" target="_blank" rel="noopener" download>
+        <img src="https://i.ytimg.com/vi/6rA90WZWy0o/hqdefault.jpg" alt="Prípiat tras la evacuación" loading="lazy">
+        <span>Prípiat, 1986 · Descargar en grande ↓</span></a>
+      <a class="gal reveal d3" href="https://i.ytimg.com/vi/BbGNtscYPFw/maxresdefault.jpg" target="_blank" rel="noopener" download>
+        <img src="https://i.ytimg.com/vi/BbGNtscYPFw/hqdefault.jpg" alt="El fuselaje en la nieve de los Andes" loading="lazy">
+        <span>Andes, 1972 · Descargar en grande ↓</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="podcast" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">El pódcast · Viernes 20:00</p>
+      <h2>Los 5 Archivos Secretos, con Riko y Nyla</h2>
+      <p>Lo que no cupo en el episodio: cinco documentos, datos y archivos por catástrofe.
+         Riko aporta las fuentes; Nyla hace las preguntas que harías tú. Escucha los archivos secretos:</p>
+    </div>
+    <figure class="pod-hosts reveal"><img src="assets/img/riko-nyla.webp" alt="Riko y Nyla, locutores de Los 5 Archivos Secretos"><figcaption><b>Riko</b> aporta las fuentes · <b>Nyla</b> hace tus preguntas</figcaption></figure>
+    <div class="pod-grid">
+      <a class="pod-card reveal" href="https://www.youtube.com/watch?v=p03HuP6nor8" target="_blank" rel="noopener">
+        <span class="pod-thumb"><img src="https://i.ytimg.com/vi/p03HuP6nor8/hqdefault.jpg" alt="Pódcast Pompeya #01" loading="lazy"
+          onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/p03HuP6nor8/hqdefault.jpg'"><span class="play" aria-hidden="true"></span></span>
+        <span class="pod-body"><b>Pompeya <em>#01</em></b><span>Los archivos que la ceniza no quemó</span><span class="card-link">Escuchar en YouTube</span></span>
+      </a>
+      <a class="pod-card reveal" href="https://www.youtube.com/watch?v=3cm9EF_owcM" target="_blank" rel="noopener">
+        <span class="pod-thumb"><img src="https://i.ytimg.com/vi/3cm9EF_owcM/hqdefault.jpg" alt="Pódcast Titanic #02" loading="lazy"
+          onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/3cm9EF_owcM/hqdefault.jpg'"><span class="play" aria-hidden="true"></span></span>
+        <span class="pod-body"><b>Titanic <em>#02</em></b><span>Lo que no cupo en la última noche</span><span class="card-link">Escuchar en YouTube</span></span>
+      </a>
+      <a class="pod-card reveal" href="https://www.youtube.com/watch?v=nrYHaavZ4mI" target="_blank" rel="noopener">
+        <span class="pod-thumb"><img src="https://i.ytimg.com/vi/nrYHaavZ4mI/hqdefault.jpg" alt="Pódcast Chernóbil #03" loading="lazy"
+          onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nrYHaavZ4mI/hqdefault.jpg'"><span class="play" aria-hidden="true"></span></span>
+        <span class="pod-body"><b>Chernóbil <em>#03</em></b><span>Las 36 horas de silencio, documento a documento</span><span class="card-link">Escuchar en YouTube</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CANAL -->
+<section id="canal" class="scene scene-canal" data-scene>
+  <div class="wrap">
+    <div class="manifesto reveal">
+      <p class="kicker">Sobre el proyecto</p>
+      <blockquote>«No te contamos la catástrofe. <b>Te ponemos dentro de ella</b>,
+        con los datos verificados y la pregunta que importa: qué habrías hecho tú.»</blockquote>
+      <p>«Si Hubieras Estado Allí» recrea catástrofes reales en segunda persona: investigación con fuentes,
+         guion en presente, escenas generadas con IA y revisadas dato a dato. La IA pone las imágenes;
+         el rigor histórico lo ponemos nosotros. Cada sábado un episodio, cinco Shorts entre semana
+         y el pódcast «Los 5 Archivos Secretos» con Riko y Nyla los viernes.</p>
+      <a class="btn" href="https://www.youtube.com/@SiHubierasEstadoAlli" target="_blank" rel="noopener">▶ Suscribirse en YouTube</a>
+      <div class="cadence">
+        <div><b>Sábado · 20:00</b><span>Episodio largo</span></div>
+        <div><b>Dom–Jue · 19:00</b><span>Un Short al día</span></div>
+        <div><b>Viernes · 20:00</b><span>Pódcast «Los 5 Archivos Secretos»</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="index.html">Si Hubieras <em>Estado Allí</em></a>
+        <p>Catástrofes históricas recreadas en segunda persona. Cada sábado, una nueva.
+           Suscríbete y no te pierdas la siguiente.</p>
+      </div>
+      <nav aria-label="Episodios">
+        <a href="episodios/pompeya.html">Pompeya, 79 d. C.</a>
+        <a href="episodios/titanic.html">Titanic, 1912</a>
+        <a href="episodios/pripiat.html">Prípiat, 1986</a>
+        <a href="episodios/andes.html">Andes, 1972</a>
+      </nav>
+      <nav aria-label="Canal">
+        <a href="https://www.youtube.com/@SiHubierasEstadoAlli" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@sihubierasestadoalli" target="_blank" rel="noopener">TikTok</a>
+      </nav>
+    </div>
+    <div class="legal">
+      <span>© <span data-year>2026</span> Si Hubieras Estado Allí</span>
+      <span>Recreaciones visuales y sonoras asistidas por IA basadas en rigor histórico y científico.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
